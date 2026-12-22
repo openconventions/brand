@@ -2,8 +2,11 @@
 
 ## [Unreleased]
 
+## [1.0.2] - 2026-12-22
+
 ### Changed
 
+- Built with brand-base 0.4.0. The logos, colours and fonts are unchanged.
 - This repository follows the handbook of the project, vendored in `external/handbook/`: a
   declaration in `repository.toml`, the same check gate as the other repositories and Git hooks.
 
