@@ -2,7 +2,16 @@
 
 ## [Unreleased]
 
-## [1.0.0]
+### Changed
+
+- `RIGHTS.md`, which is part of the release, says that the artwork came from an AI-assisted design,
+  without internal names of drafts. The rights, the artwork and the colours are unchanged.
+- The guidelines explain the leaf without the history of its drafts.
+- The README and the guidelines follow the look of the project's pages (decision 0034 of the project
+  handbook).
+- The migration notes of 1.0.0 say only that it is the first release.
+
+## [1.0.0] - 2026-12-22
 
 ### Added
 
@@ -13,6 +22,4 @@
 
 ### Migration
 
-This is the first published version. Consumers of the local draft should replace
-`--oc-palette-ink` and `--oc-palette-paper` with `--oc-palette-ultramarine` and
-`--oc-palette-porcelain`. The semantic colour roles and asset paths are unchanged.
+Nothing to change: this is the first release.

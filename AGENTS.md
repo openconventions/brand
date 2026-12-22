@@ -19,6 +19,8 @@ Run commands inside the Nix dev shell. Follow [the guidelines](docs/guidelines.m
 - Open `dist/preview/index.html` and inspect the actual favicon sizes and the circular avatar.
 - To update the base, change the tag in `vendir.yml`, run `vendir sync` and rebuild.
   Keep the lock and vendored release together. Never edit `external/` by hand.
+- The pages for people follow
+  [the look of our pages](https://github.com/openconventions/handbook/blob/main/docs/look.md).
 - Record changes under Unreleased in the changelog. Run `scripts/check` before committing.
   This includes verification of both releases and a byte comparison of the generated files.
 - Commit, push, tag or publish only on the operator's explicit instruction.
