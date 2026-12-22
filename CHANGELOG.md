@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+## [1.0.1] - 2026-12-22
+
 ### Changed
 
 - `RIGHTS.md`, which is part of the release, says that the artwork came from an AI-assisted design,
@@ -10,6 +12,7 @@
 - The README and the guidelines follow the look of the project's pages (decision 0034 of the project
   handbook).
 - The migration notes of 1.0.0 say only that it is the first release.
+- Built with brand-base 0.3.0.
 
 ## [1.0.0] - 2026-12-22
 
