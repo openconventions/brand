@@ -2,6 +2,11 @@
 
 ## [Unreleased]
 
+### Changed
+
+- This repository follows the handbook of the project, vendored in `external/handbook/`: a
+  declaration in `repository.toml`, the same check gate as the other repositories and Git hooks.
+
 ## [1.0.1] - 2026-12-22
 
 ### Changed
