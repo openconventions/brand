@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 964 107">
+<title>Open Conventions</title>
+<g fill="#222222" fill-rule="evenodd">
+<g transform="translate(0 7)">
+<path d="M0 41A42 40 0 1 1 84 41A42 40 0 1 1 0 41Z M21 41A21 21 0 1 1 63 41A21 21 0 1 1 21 41Z"/>
+</g>
+<g transform="translate(89 7)">
+<path d="M0 21H19V27C34 11 63 22 63 51S34 89 19 75V100H0Z M31 38C14 38 14 64 31 64S48 38 31 38Z"/>
+</g>
+<g transform="translate(155 7)">
+<path d="M20 56C22 67 36 69 44 60L56 70C40 91 0 82 0 51 C0 10 65 8 60 56Z M20 44H41C39 32 23 32 20 44Z"/>
+</g>
+<g transform="translate(220 7)">
+<path d="M0 21H19V27C31 13 57 19 57 42V80H38V48C38 34 19 34 19 48V80H0Z"/>
+</g>
+<g transform="translate(304 7)">
+<path d="M76.3731 21L58.1865 30.5A21 21 0 1 0 58.1865 51.5L76.3731 61A42 40 0 1 1 76.3731 21Z"/>
+</g>
+<g transform="translate(383 7)">
+<path d="M0 50.5A32 30.5 0 1 1 64 50.5A32 30.5 0 1 1 0 50.5Z M19 50.5A13 13 0 1 1 45 50.5A13 13 0 1 1 19 50.5Z"/>
+</g>
+<g transform="translate(452 7)">
+<path d="M0 21H19V27C31 13 57 19 57 42V80H38V48C38 34 19 34 19 48V80H0Z"/>
+</g>
+<g transform="translate(512 7)">
+<path d="M0 21H21L32 57L43 21H64L42 80H22Z"/>
+</g>
+<g transform="translate(577 7)">
+<path d="M20 56C22 67 36 69 44 60L56 70C40 91 0 82 0 51 C0 10 65 8 60 56Z M20 44H41C39 32 23 32 20 44Z"/>
+</g>
+<g transform="translate(642 7)">
+<path d="M0 21H19V27C31 13 57 19 57 42V80H38V48C38 34 19 34 19 48V80H0Z"/>
+</g>
+<g transform="translate(704 7)">
+<path d="M9 6L28 4V21H42V38H28V56Q28 66 41 62L42 79Q9 88 9 60V38H0V21H9Z"/>
+</g>
+<g transform="translate(751 7)">
+<path d="M1.5 21H20.5V80H1.5Z M0 4A11 11 0 1 0 22 4A11 11 0 1 0 0 4Z"/>
+</g>
+<g transform="translate(778 7)">
+<path d="M0 50.5A32 30.5 0 1 1 64 50.5A32 30.5 0 1 1 0 50.5Z M19 50.5A13 13 0 1 1 45 50.5A13 13 0 1 1 19 50.5Z"/>
+</g>
+<g transform="translate(847 7)">
+<path d="M0 21H19V27C31 13 57 19 57 42V80H38V48C38 34 19 34 19 48V80H0Z"/>
+</g>
+<g transform="translate(908 7)">
+<path d="M54 28L45 40C38 34 20 32 20 38C20 45 56 38 56 61 C56 85 19 87 0 70L10 58C19 67 37 69 37 63 C37 56 2 63 2 40C2 18 32 13 54 28Z"/>
+</g>
+</g>
+</svg>

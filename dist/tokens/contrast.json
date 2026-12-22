@@ -1,0 +1,76 @@
+{
+  "light": [
+    {
+      "foreground": "text",
+      "background": "background",
+      "ratio": 8.77,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "on-brand",
+      "background": "brand",
+      "ratio": 8.77,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "brand-text",
+      "background": "background",
+      "ratio": 8.77,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "focus",
+      "background": "background",
+      "ratio": 8.77,
+      "minimum": 3.0,
+      "pass": true
+    },
+    {
+      "foreground": "focus-on-brand",
+      "background": "brand",
+      "ratio": 8.77,
+      "minimum": 3.0,
+      "pass": true
+    }
+  ],
+  "dark": [
+    {
+      "foreground": "text",
+      "background": "background",
+      "ratio": 8.77,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "on-brand",
+      "background": "brand",
+      "ratio": 8.77,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "brand-text",
+      "background": "background",
+      "ratio": 8.77,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "focus",
+      "background": "background",
+      "ratio": 8.77,
+      "minimum": 3.0,
+      "pass": true
+    },
+    {
+      "foreground": "focus-on-brand",
+      "background": "brand",
+      "ratio": 8.77,
+      "minimum": 3.0,
+      "pass": true
+    }
+  ]
+}

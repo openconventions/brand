@@ -1,0 +1,7 @@
+* text=auto eol=lf
+flake.lock linguist-generated
+dist/** -text linguist-generated
+external/** -text linguist-vendored
+src/**/*.svg linguist-generated
+LICENSES/** -text
+OFL*.txt -text

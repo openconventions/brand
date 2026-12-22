@@ -1,0 +1,17 @@
+{
+  "$schema": "https://openconventions.github.io/brand-base/schemas/v1/profile.schema.json",
+  "name": "x-social",
+  "description": "Square profile image for square and circular crops.",
+  "outputs": [
+    {
+      "path": "social/{slug}-avatar-800.png",
+      "source": [
+        "appIcon"
+      ],
+      "format": "png",
+      "width": 800,
+      "height": 800,
+      "usage": "avatar"
+    }
+  ]
+}

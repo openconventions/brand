@@ -1,0 +1,10 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "${BASH_SOURCE[0]}")/.."
+export PYTHONDONTWRITEBYTECODE=1
+nixfmt --check flake.nix
+python3 external/brand-base/tools/oc_release.py verify external/brand-base
+python3 external/brand-base/tools/brand.py check .
+scripts/build --check
+python3 external/brand-base/tools/oc_release.py verify dist
+reuse --root dist lint --quiet

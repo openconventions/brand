@@ -1,0 +1,255 @@
+{
+  "$schema": "https://openconventions.github.io/brand-base/schemas/v1/identity.schema.json",
+  "slug": "open-conventions",
+  "name": "Open Conventions",
+  "cssPrefix": "oc",
+  "release": "openconventions/brand",
+  "licence": "LicenseRef-OpenConventions-Brand",
+  "copyright": "2026 Open Conventions contributors",
+  "assets": [
+    {
+      "source": "src/logo/horizontal-color.svg",
+      "kind": "logo",
+      "layout": "horizontal",
+      "treatment": "color",
+      "surface": "light",
+      "minWidth": {
+        "px": 264,
+        "mm": 54
+      },
+      "clearSpace": 0.25
+    },
+    {
+      "source": "src/logo/horizontal-reverse.svg",
+      "kind": "logo",
+      "layout": "horizontal",
+      "treatment": "color",
+      "surface": "dark",
+      "minWidth": {
+        "px": 264,
+        "mm": 54
+      },
+      "clearSpace": 0.25
+    },
+    {
+      "source": "src/logo/horizontal-black.svg",
+      "kind": "logo",
+      "layout": "horizontal",
+      "treatment": "black",
+      "surface": "light",
+      "minWidth": {
+        "px": 264,
+        "mm": 54
+      },
+      "clearSpace": 0.25
+    },
+    {
+      "source": "src/logo/horizontal-white.svg",
+      "kind": "logo",
+      "layout": "horizontal",
+      "treatment": "white",
+      "surface": "dark",
+      "minWidth": {
+        "px": 264,
+        "mm": 54
+      },
+      "clearSpace": 0.25
+    },
+    {
+      "source": "src/logo/horizontal-grayscale.svg",
+      "kind": "logo",
+      "layout": "horizontal",
+      "treatment": "grayscale",
+      "surface": "light",
+      "minWidth": {
+        "px": 264,
+        "mm": 54
+      },
+      "clearSpace": 0.25
+    },
+    {
+      "source": "src/logo/stacked-color.svg",
+      "kind": "logo",
+      "layout": "stacked",
+      "treatment": "color",
+      "surface": "light",
+      "minWidth": {
+        "px": 180,
+        "mm": 38
+      },
+      "clearSpace": 0.12
+    },
+    {
+      "source": "src/logo/stacked-reverse.svg",
+      "kind": "logo",
+      "layout": "stacked",
+      "treatment": "color",
+      "surface": "dark",
+      "minWidth": {
+        "px": 180,
+        "mm": 38
+      },
+      "clearSpace": 0.12
+    },
+    {
+      "source": "src/logo/stacked-black.svg",
+      "kind": "logo",
+      "layout": "stacked",
+      "treatment": "black",
+      "surface": "light",
+      "minWidth": {
+        "px": 180,
+        "mm": 38
+      },
+      "clearSpace": 0.12
+    },
+    {
+      "source": "src/logo/stacked-white.svg",
+      "kind": "logo",
+      "layout": "stacked",
+      "treatment": "white",
+      "surface": "dark",
+      "minWidth": {
+        "px": 180,
+        "mm": 38
+      },
+      "clearSpace": 0.12
+    },
+    {
+      "source": "src/logo/stacked-grayscale.svg",
+      "kind": "logo",
+      "layout": "stacked",
+      "treatment": "grayscale",
+      "surface": "light",
+      "minWidth": {
+        "px": 180,
+        "mm": 38
+      },
+      "clearSpace": 0.12
+    },
+    {
+      "source": "src/logo/symbol-color.svg",
+      "kind": "symbol",
+      "treatment": "color",
+      "surface": "light",
+      "minWidth": {
+        "px": 40,
+        "mm": 9
+      },
+      "clearSpace": 0.15
+    },
+    {
+      "source": "src/logo/symbol-reverse.svg",
+      "kind": "symbol",
+      "treatment": "color",
+      "surface": "dark",
+      "minWidth": {
+        "px": 40,
+        "mm": 9
+      },
+      "clearSpace": 0.15
+    },
+    {
+      "source": "src/logo/symbol-black.svg",
+      "kind": "symbol",
+      "treatment": "black",
+      "surface": "light",
+      "minWidth": {
+        "px": 40,
+        "mm": 9
+      },
+      "clearSpace": 0.15
+    },
+    {
+      "source": "src/logo/symbol-white.svg",
+      "kind": "symbol",
+      "treatment": "white",
+      "surface": "dark",
+      "minWidth": {
+        "px": 40,
+        "mm": 9
+      },
+      "clearSpace": 0.15
+    },
+    {
+      "source": "src/logo/symbol-grayscale.svg",
+      "kind": "symbol",
+      "treatment": "grayscale",
+      "surface": "light",
+      "minWidth": {
+        "px": 40,
+        "mm": 9
+      },
+      "clearSpace": 0.15
+    },
+    {
+      "source": "src/logo/wordmark-color.svg",
+      "kind": "wordmark",
+      "treatment": "color",
+      "surface": "light",
+      "minWidth": {
+        "px": 156,
+        "mm": 32
+      },
+      "clearSpace": 0.5
+    },
+    {
+      "source": "src/logo/wordmark-reverse.svg",
+      "kind": "wordmark",
+      "treatment": "color",
+      "surface": "dark",
+      "minWidth": {
+        "px": 156,
+        "mm": 32
+      },
+      "clearSpace": 0.5
+    },
+    {
+      "source": "src/logo/wordmark-black.svg",
+      "kind": "wordmark",
+      "treatment": "black",
+      "surface": "light",
+      "minWidth": {
+        "px": 156,
+        "mm": 32
+      },
+      "clearSpace": 0.5
+    },
+    {
+      "source": "src/logo/wordmark-white.svg",
+      "kind": "wordmark",
+      "treatment": "white",
+      "surface": "dark",
+      "minWidth": {
+        "px": 156,
+        "mm": 32
+      },
+      "clearSpace": 0.5
+    },
+    {
+      "source": "src/logo/wordmark-grayscale.svg",
+      "kind": "wordmark",
+      "treatment": "grayscale",
+      "surface": "light",
+      "minWidth": {
+        "px": 156,
+        "mm": 32
+      },
+      "clearSpace": 0.5
+    }
+  ],
+  "web": {
+    "profile": [
+      "web-2026",
+      "x-social"
+    ],
+    "favicon": "src/web/favicon.svg",
+    "appIcon": "src/web/app.svg",
+    "maskable": "src/web/maskable.svg",
+    "monochrome": "src/web/monochrome.svg",
+    "linkPreview": {
+      "source": "src/social/og.svg",
+      "alt": "Open Conventions with a branching oak leaf in porcelain white on ultramarine blue."
+    }
+  }
+}
