@@ -1,4 +1,4 @@
-"""Construct the 75 artwork. All measurements are in local SVG units."""
+"""Draws the artwork from src/drawing.json. All measurements are in local SVG units."""
 
 import argparse
 import json

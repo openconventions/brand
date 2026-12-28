@@ -48,10 +48,14 @@ together with its [manifest](dist/manifest.json).
 `scripts/build` draws and builds everything, `scripts/check` is the gate, both in the Nix dev shell.
 Start with [AGENTS.md](AGENTS.md).
 
+`scripts/release` makes the release of the version in `VERSION`: `--dry-run` tries it, and only
+`--publish` pushes the tag and publishes.
+
 ## 📜 Licence
 
-The artwork is [reserved](RIGHTS.md): you may use the logo to name the project. Texts are under
-CC BY 4.0, scripts and configuration under Apache-2.0. Details: [`REUSE.toml`](REUSE.toml).
+The artwork is [reserved](RIGHTS.md): you may use the unchanged logo to name the project and pass it
+on with our repositories. The colour values are free. Texts are under CC BY 4.0, scripts and
+configuration under Apache-2.0. Details: [`REUSE.toml`](REUSE.toml).
 
 [open-conventions]: https://github.com/openconventions
 [brand-base]: https://github.com/openconventions/brand-base
