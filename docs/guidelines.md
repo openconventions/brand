@@ -31,14 +31,22 @@ has additional padding for platform crops. Keep the supplied proportions and spa
 
 ## 🎨 Colour and type
 
-Use Ultramarine (`#253BA4`) on Porcelain (`#F6F7FF`) or the reverse. The suffixes `on-light`
-and `on-dark` describe the background. Use the black or white files for single-ink work
-and grayscale for tonal reproduction. Keep busy images outside the clear space.
-The PDFs use screen colours. Agree print colours with the printer before production.
+Use Ultramarine (`#253BA4`) on Porcelain (`#F6F7FF`) or the reverse. The suffixes `on-light` and
+`on-dark` describe the background: `on-light` also works on white, and `on-dark` on other dark
+surfaces, never the other way round. Use the black or white files for single-ink work and grayscale
+for tonal reproduction. Keep busy images outside the clear space. The PDFs use screen colours, also
+the black ones: ask the printer to map black to the single ink, and agree print colours before
+production.
 
 The lettering consists of custom outlines. Always use the supplied paths. For accompanying
 text use `system-ui, sans-serif` at 400 for body text and 700 for emphasis. These fonts
 come from the reader's system under its own licences. No font files are distributed.
+
+## 📦 Preview images of the repositories
+
+Every public repository of the project has a preview image on GitHub, 1280 × 640 px, with the leaf,
+the wordmark, its name and one line about it. They are uploaded by hand and are not part of the
+release: renew them after a change of the logo or the colours.
 
 ## ♿ Accessibility
 

@@ -14,6 +14,8 @@ Read `.agents/handbook.md` first: it is the handbook of the project, vendored in
 - `python3 external/brand-base/tools/brand.py check .` – validates sources and contrast.
 - `python3 external/brand-base/tools/brand.py build .` – builds from current SVGs.
 - `python3 external/brand-base/tools/brand.py build . --check` – checks the release.
+- `scripts/release` – makes the release of the version in `VERSION` after the gate; `--dry-run`
+  tries it, and only `--publish` pushes the tag and publishes.
 
 ## Local workflow
 

@@ -2,6 +2,16 @@
 
 ## [Unreleased]
 
+### Changed
+
+- The terms say what they allow: the unchanged artwork may be passed on with the project's
+  repositories, their forks, mirrors and packages. Changing it, or using it as the mark of something
+  else, still needs permission. The colour values and other data are free for any use, under
+  CC0-1.0.
+- `RIGHTS.md`, which is part of the release, links the guidelines and says whom to ask.
+- The guidelines say which files work on white and on other dark surfaces, that a printer maps the
+  black files to the single ink, and how the preview images of the repositories are made.
+
 ## [1.0.2] - 2026-12-22
 
 ### Changed
