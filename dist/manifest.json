@@ -1,9 +1,9 @@
 {
   "name": "openconventions/brand",
-  "version": "1.0.2",
+  "version": "1.1.0",
   "standard": {
     "name": "openconventions/brand-base",
-    "version": "0.4.0"
+    "version": "0.6.0"
   },
   "executable": [],
   "files": {
@@ -610,7 +610,7 @@
       "bytes": 2090
     },
     "preview/index.html": {
-      "sha256": "e1427dcb3d98f37a3c5c62b250d84b1e4e4d801bd81a7ccd07ed0a3a4c69e774",
+      "sha256": "14b2045f91b149bb9bea885087cdc88c78e36286c4747fac609cea2a65c7979d",
       "bytes": 16279
     },
     "social/open-conventions-avatar-800.png": {

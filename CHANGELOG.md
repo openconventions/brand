@@ -2,8 +2,11 @@
 
 ## [Unreleased]
 
+## [1.1.0] - 2026-12-28
+
 ### Changed
 
+- Built with brand-base 0.6.0. The logos, the icons and the colours are unchanged.
 - The terms say what they allow: the unchanged artwork may be passed on with the project's
   repositories, their forks, mirrors and packages. Changing it, or using it as the mark of something
   else, still needs permission. The colour values and other data are free for any use, under
